@@ -1,4 +1,4 @@
-# AgriYukt Service Management 
+# AgriYukt Service Management (sample)
 
 Sample SLA, incident log and runbook for AgriYukt, a B2B agri marketplace app live on the Play Store. Written as a self study exercise in ITIL 4 and SLA basics. This is practice material and not a signed contract. Incident data is sample data.
 
